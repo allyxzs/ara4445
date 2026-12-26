@@ -1,0 +1,7 @@
+name: ara4445
+version: 1.0.0
+description: ARA 4445 Planner Book Club reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
